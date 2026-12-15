@@ -1,0 +1,160 @@
+@font-face {
+  font-family: "Tinos";
+  src: url("fonts/tinos-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tinos";
+  src: url("fonts/tinos-latin-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tinos";
+  src: url("fonts/tinos-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tinos";
+  src: url("fonts/tinos-latin-700-italic.woff2") format("woff2");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cousine";
+  src: url("fonts/cousine-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Theme tokens: change the look here.
+   A plain 90s home page: black, warm white text, one link blue, one visited purple. */
+:root {
+  --bg: #0b0b0b;
+  --ink: #e9e4d6;
+  --dim: #a8a395;
+  --link: #8fb0ff;
+  --visited: #c3a6ff;
+  --bevel-light: #8a8a8a;
+  --bevel-dark: #3a3a3a;
+  --serif: "Tinos", "Times New Roman", serif;
+  --mono: "Cousine", "Courier New", monospace;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.125rem;
+  line-height: 1.4;
+}
+
+.page {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2rem;
+}
+
+a { color: var(--link); }
+a:visited { color: var(--visited); }
+a:hover { color: var(--ink); }
+a:focus-visible { outline: 1px dotted var(--ink); outline-offset: 2px; }
+
+h1, h2 { font-weight: 700; margin: 0 0 0.5rem; }
+
+h1 {
+  font-size: 2.5rem;
+  line-height: 1.1;
+}
+
+h2 { font-size: 1.5rem; }
+
+p { margin: 0 0 0.75rem; }
+
+/* Classic beveled rule. */
+hr {
+  border: 0;
+  border-top: 1px solid var(--bevel-dark);
+  border-bottom: 1px solid var(--bevel-light);
+  margin: 1.25rem 0;
+}
+
+.masthead { text-align: center; }
+
+.tagline {
+  font-style: italic;
+  color: var(--dim);
+}
+
+.nav { font-size: 1rem; }
+
+.date {
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  margin-right: 0.4rem;
+}
+
+/* Table with the old raised border look. */
+.games {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 2px;
+  border: 2px solid;
+  border-color: var(--bevel-light) var(--bevel-dark) var(--bevel-dark) var(--bevel-light);
+}
+
+.games th,
+.games td {
+  border: 1px solid;
+  border-color: var(--bevel-dark) var(--bevel-light) var(--bevel-light) var(--bevel-dark);
+  padding: 0.4rem 0.55rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.games th {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--dim);
+}
+
+.num,
+.status {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .status { white-space: normal; }
+}
+
+.year { color: var(--dim); }
+
+.more {
+  margin-top: 0.6rem;
+  font-size: 1rem;
+}
+
+.foot {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--dim);
+}
+
+.foot p { margin: 0 0 0.35rem; }
